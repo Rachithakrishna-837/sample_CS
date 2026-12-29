@@ -1,1 +1,1 @@
-# sample_CS
+Welcome to Github lab
